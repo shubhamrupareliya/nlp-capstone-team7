@@ -91,7 +91,3 @@ If the `.joblib` exceeds 50 MB, lower `max_features` in Notebook 04 or store it 
 | 2 | Machine learning | Notebooks 04, 05, error analysis, improvements |
 | 3 | App and integration | `app.py`, `text_utils.predict_article`, tests, GitHub, presentation coordination |
 
-Everyone must be able to explain every file (the teacher asks each member individually). Fill in actual contributions here before submission: _to fill_.
-
-## AI assistant use
-This project scaffold was generated with Claude. Every member must read, run and be able to modify the code; report in the presentation what was checked or corrected.
