@@ -1,0 +1,12 @@
+# Runtime (app.py). After training, pin scikit-learn to the version printed by Notebook 04
+# (models/training_metadata.json -> "sklearn_version"): joblib models are version-sensitive.
+gradio>=4.44
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3
+# Only for the notebooks when run locally (Colab already has them)
+pyarrow>=14
+matplotlib>=3.7
+seaborn>=0.13
+jupyter
